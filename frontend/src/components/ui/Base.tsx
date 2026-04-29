@@ -78,7 +78,7 @@ export const Button: React.FC<ButtonProps> = ({
 };
 
 interface BadgeProps extends React.HTMLAttributes<HTMLDivElement> {
-  variant?: 'default' | 'success' | 'warning' | 'danger' | 'info' | 'primary';
+  variant?: 'default' | 'success' | 'warning' | 'danger' | 'info' | 'primary' | 'ghost';
 }
 
 export const Badge: React.FC<BadgeProps> = ({ children, variant = 'default', className, ...props }) => {
@@ -89,6 +89,7 @@ export const Badge: React.FC<BadgeProps> = ({ children, variant = 'default', cla
     danger: 'bg-red-500/10 text-red-400 border border-red-500/20',
     info: 'bg-blue-500/10 text-blue-400 border border-blue-500/20',
     primary: 'bg-primary/20 text-primary border border-primary/30',
+    ghost: 'bg-transparent text-muted-foreground border-transparent hover:text-white',
   };
 
   return (
